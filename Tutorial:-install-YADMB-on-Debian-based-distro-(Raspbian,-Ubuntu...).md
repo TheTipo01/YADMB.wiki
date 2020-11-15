@@ -3,7 +3,7 @@
 First thing, we need to install some packages
 
 ```
-sudo apt install build-essential golang-go git youtube-dl ffmpeg python3-pip -y
+sudo apt install build-essential golang-go git youtube-dl ffmpeg python3-pip libopus-dev -y
 ```
 
 After installation is done, we can clone the repo with
