@@ -26,4 +26,6 @@ go get -u github.com/bwmarrin/dca/cmd/dca
 sudo pip3 install lyricsgenius
 ```
 
-Remember to modify the `example_config.yml`, adding all required tokens and renaming it to `config.yml`
+Final things:
+- add `dca` to your path, you can do that by creating a symlink of that executable to your `/usr/bin` directory (`ln -s /home/thetipo01/go/bin/dca /usr/bin/dca`)
+- modify the `example_config.yml`, adding all required tokens and renaming it to `config.yml`
