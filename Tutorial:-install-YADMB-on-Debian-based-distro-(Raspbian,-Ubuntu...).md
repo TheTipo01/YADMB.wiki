@@ -2,28 +2,27 @@
 
 First thing, we need to install some packages
 
-```
-sudo apt install build-essential golang-go git youtube-dl ffmpeg python3-pip libopus-dev -y
+```Bash
+sudo apt install build-essential golang-go git yt-dlp ffmpeg python3-pip libopus-dev -y
 ```
 
 After installation is done, we can clone the repo with
 
-```
+```Bash
 git clone https://github.com/TheTipo01/YADMB
 ```
 
 Enter the directory, and build the bot
 
-```
+```Bash
 cd YADMB
 go build
 ```
 
-We still need to install DCA and LyricsGenius
+We only need to install DCA
 
-```
+```Bash
 go get -u github.com/bwmarrin/dca/cmd/dca
-sudo pip3 install lyricsgenius
 ```
 
 Final things:
